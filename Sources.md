@@ -4,6 +4,15 @@ Reporting sources cited by the [Prompt Injection in the Wild](README.MD) tracker
 
 | Report / Technique | Source | Reported | URL |
 |---|---|---|---|
+| Semantic Kernel vector-store filter injection to RCE (CVE-2026-26030) | Microsoft Defender Security Research Team (Microsoft) | May 2026 | https://www.microsoft.com/en-us/security/blog/2026/05/07/prompts-become-shells-rce-vulnerabilities-ai-agent-frameworks/ |
+| Semantic Kernel arbitrary file write via DownloadFileAsync (CVE-2026-25592) | Microsoft Defender Security Research Team (Microsoft) | May 2026 | https://www.microsoft.com/en-us/security/blog/2026/05/07/prompts-become-shells-rce-vulnerabilities-ai-agent-frameworks/ |
+| Comment and Control (GitHub PR/issue metadata hijacks coding-agent CI actions) | Aonan Guan | Apr 2026 | https://www.securityweek.com/claude-code-gemini-cli-github-copilot-agents-vulnerable-to-prompt-injection-via-comments/ |
+| GrafanaGhost (Grafana AI-assistant guardrail/URL-validation chain) | Noma Security | Apr 2026 | https://www.securityweek.com/grafanaghost-attackers-can-abuse-grafana-to-leak-enterprise-data/ |
+| PipeLeak (Salesforce Agentforce indirect prompt injection via business form) | Capsule Security | Apr 2026 | https://venturebeat.com/security/microsoft-salesforce-copilot-agentforce-prompt-injection-cve-agent-remediation-playbook |
+| Web-based indirect prompt injection in the wild (Unit 42 telemetry) | Unit 42 (Palo Alto Networks) | Mar 2026 | https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/ |
+| AgentWorm / "ClawWorm" (OpenClaw self-propagating worm) | Yihao Zhang, Zeming Wei et al. | Mar 2026 | https://arxiv.org/abs/2603.15727 |
+| Clinejection (Cline CI cache-poisoning via Claude Code triage) | Adnan Khan | Feb 2026 | https://adnanthekhan.com/posts/clinejection/ |
+| ShareLeak (Microsoft Copilot Studio indirect prompt injection, CVE-2026-21520) | Capsule Security | Jan 2026 | https://nvd.nist.gov/vuln/detail/CVE-2026-21520 |
 | ASCII smuggling across LLMs (FireTail) | Viktor Markopoulos (FireTail) | Oct 2025 | https://www.firetail.ai/blog/ghosts-in-the-machine-ascii-smuggling-across-various-llms |
 | CamoLeak (GitHub Copilot Chat) | Omer Mayraz (Legit Security) | Oct 2025 | https://www.legitsecurity.com/blog/camoleak-critical-github-copilot-vulnerability-leaks-private-source-code |
 | ChatGPT Atlas omnibox injection | NeuralTrust | Oct 2025 | https://neuraltrust.ai/blog/openai-atlas-omnibox-prompt-injection |
